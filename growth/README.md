@@ -35,7 +35,13 @@ Press **Run week 1**, work through **Approvals**, click **Simulate this week's i
 
 ## Website
 
-`site/` is the public website for Hyniqe Growth, live at **https://hyniqe-growth.vercel.app**. It is a static page (no framework) in the same visual family as the Hyniqe Shield site, with two things built from the product's own code: a **clickable dashboard preview** (a real week 1 for both demo companies: overview, approvals, the week's calendar, leads, the Friday report, the health check and the team) and a **free marketing health check that runs in the visitor's browser** with the product's 19 rules. `npm run build:site` regenerates `site/assets/health-core.js` and `site/assets/data.js`, and a test fails if they drift. Demo companies have fixed ids, so the demo week, the samples and the preview repeat exactly. Links point to the `main` branch, set in `site/assets/site.js`.
+`site/` is the public website for Hyniqe Growth, live at **https://hyniqe-growth.vercel.app**. It is static (no framework) and written for clients: home, websites, how it works, a free website check, contact and privacy, plus a sample site for the demo café in `site/samples/chai-and-crumb/`.
+
+- The pages come from `scripts/site-pages.ts`. Edit that file, then run `npm run build:site`. A test fails if `site/` is out of date.
+- The before and after scores on the site are measured by the product's own health check when the site is built.
+- The dashboard preview is a real week 1 for both demo companies, and the free check uses the product's 19 rules in the visitor's browser.
+- The contact form writes an email to hello@hyniqe.com in the visitor's own email app. Nothing is sent to a server.
+- Repository links point to the `hyniqe-growth` branch, set in `site/assets/site.js`. Change it to `main` after merging.
 
 ## How it works
 
