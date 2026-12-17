@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the AI marketing team works | Hyniqe Growth</title>
+<meta name="description" content="Eleven AI agents plan, write, check and report every week, with a person approving the risky parts. Click through a sample week for two demo companies.">
+<link rel="canonical" href="https://hyniqe-growth.vercel.app/how-it-works/">
+<meta property="og:title" content="How the AI marketing team works | Hyniqe Growth">
+<meta property="og:description" content="Eleven AI agents plan, write, check and report every week, with a person approving the risky parts. Click through a sample week for two demo companies.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hyniqe-growth.vercel.app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#03141a">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="rgba(159,240,196,.14)"/><path d="M7 23 L13 15 L18 20 L25 10" fill="none" stroke="#9ff0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.5 10 H25 V15.5" fill="none" stroke="#9ff0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Hyniqe Growth</a>
+  <nav class="tabs" aria-label="Main"><a href="/websites/">Websites</a><a href="/how-it-works/" aria-current="page">How it works</a><a href="/check/">Check your site</a><a href="/#prices">Prices</a></nav>
+  <a class="pill" href="/contact/">Contact us</a>
+</div></header>
+<main id="main">
+<section class="page-top"><div class="wrap"><h1 class="mid">Eleven agents and one weekly plan.</h1><p class="lede">After your site is live, this is what works on it. Each agent has one job. Anything risky waits for a person.</p></div></section>
+
+<section class="band" id="dashboard" style="padding-top:0"><div class="wrap">
+  <div class="head-row"><h2>Look through a sample week</h2><p class="muted small" style="max-width:34em;margin:0">This is week 1 from the product, run for two made-up companies. Every plan, draft, approval and report is here to open.</p></div>
+  <div class="dash-controls"><div class="seg" role="tablist" aria-label="Company" id="co-switch"></div><span class="small" id="co-mode"></span></div>
+  <div class="app" id="dash"></div>
+  <p class="preview-note">A read-only preview with sample data. <a data-samples href="#">Read every draft in full</a></p>
+</div></section>
+
+<section class="band light"><div class="wrap">
+  <h2>The week</h2>
+  <ol class="ol">
+    <li><h3>Plan</h3><p>On Monday, the lead agent sets one goal from your targets and last week's results.</p></li>
+    <li><h3>Make</h3><p>The others write posts, pages, ads, emails and replies in your voice.</p></li>
+    <li><h3>Check</h3><p>Every draft is scanned for claims you can't prove, missing unsubscribe links and spend over budget.</p></li>
+    <li><h3>Learn</h3><p>On Friday you get the numbers. What worked, and what you rejected, shapes the next plan.</p></li>
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>You decide how much you see</h2>
+  <div class="grid" style="margin-top:36px">
+    <div class="card"><h3>Cautious</h3><p>Anything that leaves the building needs your yes.</p></div>
+    <div class="card"><h3>Balanced</h3><p>Ordinary posts go out on their own. Anything flagged comes to you.</p></div>
+    <div class="card"><h3>Hands-off</h3><p>You only hear about spending, personal outreach and flagged work.</p></div>
+  </div>
+  <p class="caption">Spending money and messaging people one to one always need a person's yes, whichever you choose.</p>
+  <div class="guard" style="margin-top:64px;align-items:center">
+    <div><h2 style="font-size:clamp(30px,3.6vw,44px)">It catches what you'd regret posting</h2><p class="muted" style="margin-top:16px">In the sample week, an agent wrote a claim the café couldn't prove. The check stopped it, the agent rewrote it, and only the new version went through.</p></div>
+    <div class="compare">
+      <div class="post before"><div class="lab"><span>First draft</span><span>Stopped</span></div>Weekend plans sorted. Our regulars <mark>voted us the best in town</mark>, come and see why.</div>
+      <div class="post after"><div class="lab"><span>Second draft</span><span>Passed</span></div>Weekend plans sorted. Our regulars keep coming back, come and see why.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="team" style="padding-top:0"><div class="wrap">
+  <h2>Meet the agents</h2>
+  <div class="team" id="agents"></div>
+</div></section>
+
+<section class="band light"><div class="wrap oss">
+  <div><h2>Have developers? Run it yourself.</h2><p class="lede" style="margin:18px 0 24px">The agent software is open source under AGPL-3.0. It's a working early version: publishing is simulated unless you connect your own n8n, Make or Zapier flow.</p><a class="btn" data-repo href="#">Open it on GitHub</a></div>
+  <pre class="term" style="background:var(--ink)" aria-label="Commands to run Hyniqe Growth"><span class="p">$</span> git clone -b hyniqe-growth \
+    https://github.com/HiteshChakravarti/Hyniqe.git
+<span class="p">$</span> cd Hyniqe/growth
+<span class="p">$</span> npm start</pre>
+</div></section>
+
+<section class="band tight cta-band"><div class="wrap"><h2>Start with your website.</h2><a class="btn" href="/contact/">Get a free website check</a></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <span>Hyniqe Growth, part of <a href="https://hyniqe.com">Hyniqe</a>. Pune, India. <a href="mailto:hello@hyniqe.com">hello@hyniqe.com</a></span>
+  <nav aria-label="Footer"><a href="/websites/">Websites</a><a href="/how-it-works/">How it works</a><a href="/check/">Check your site</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></footer>
+<script type="module" src="/assets/site.js"></script>
+<script type="module" src="/assets/how.js"></script>
+</body>
+</html>
