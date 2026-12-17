@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hyniqe-growth.vercel.app/sitemap.xml
