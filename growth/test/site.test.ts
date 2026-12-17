@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { buildSiteFiles } from '../scripts/build-site.ts';
 import { runHealthCheck } from '../src/checks/health-check.ts';
 import { site } from './helpers.ts';
@@ -26,5 +26,16 @@ test('the browser health check gives exactly the same result as the product', as
     const a = runHealthCheck(p);
     const b = browser.checkPage(data.RULES, p, a.at);
     assert.deepEqual(b, a);
+  }
+});
+
+test('every internal link and file on the website exists', async () => {
+  const pages = Object.entries(await buildSiteFiles()).filter(([p]) => p.endsWith('.html'));
+  assert.ok(pages.length >= 7);
+  for (const [path, html] of pages) {
+    for (const [, ref] of html.matchAll(/(?:href|src)="(\/[^"#]*)/g)) {
+      const file = ref.endsWith('/') ? `${ref}index.html` : ref;
+      assert.ok(existsSync(new URL(`site${file}`, ROOT)), `${path} links to ${ref}, which does not exist`);
+    }
   }
 });
