@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free website check: score your site | Hyniqe Growth</title>
+<meta name="description" content="Score your website out of 100 and see what to fix first. The check is free, runs in your browser and needs no email address.">
+<link rel="canonical" href="https://hyniqe-growth.vercel.app/check/">
+<meta property="og:title" content="Free website check: score your site | Hyniqe Growth">
+<meta property="og:description" content="Score your website out of 100 and see what to fix first. The check is free, runs in your browser and needs no email address.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hyniqe-growth.vercel.app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#03141a">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="rgba(159,240,196,.14)"/><path d="M7 23 L13 15 L18 20 L25 10" fill="none" stroke="#9ff0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.5 10 H25 V15.5" fill="none" stroke="#9ff0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Hyniqe Growth</a>
+  <nav class="tabs" aria-label="Main"><a href="/websites/">Websites</a><a href="/how-it-works/">How it works</a><a href="/check/" aria-current="page">Check your site</a><a href="/#prices">Prices</a></nav>
+  <a class="pill" href="/contact/">Contact us</a>
+</div></header>
+<main id="main">
+<section class="page-top"><div class="wrap"><h1 class="mid">Is your website losing customers?</h1><p class="lede">Get a score out of 100 and a list of fixes, most urgent first. Nothing you paste leaves your browser.</p></div></section>
+<section class="band light" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap">
+  <div class="check-grid" style="margin-top:0">
+    <div class="card">
+      <label class="l" for="html">Paste your page's code</label>
+      <textarea id="html" spellcheck="false" placeholder="On a computer, open your website and press Ctrl+U (Cmd+Option+U on a Mac). Select everything, copy it and paste it here."></textarea>
+      <div class="check-row"><button class="btn small" id="run" type="button">Check my page</button></div>
+      <div class="err" id="err" role="alert"></div>
+      <div class="check-row" style="margin-top:4px"><span class="or">Or see an example:</span><button class="btn small ghost" data-demo="cafe" type="button">A weak site</button><button class="btn small ghost" data-demo="saas" type="button">A strong site</button></div>
+    </div>
+    <div class="card result empty" id="result" aria-live="polite"><p>Your score and fixes will appear here.</p></div>
+  </div>
+</div></section>
+<section class="band"><div class="wrap"><h2>On a phone, or don't want to touch code?</h2><p class="lede" style="margin-top:18px">Send us the address. We'll run the check, look at the site ourselves and write back with what to fix first.</p><div class="btns left"><a class="btn" href="/contact/">Ask us to check it</a></div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <span>Hyniqe Growth, part of <a href="https://hyniqe.com">Hyniqe</a>. Pune, India. <a href="mailto:hello@hyniqe.com">hello@hyniqe.com</a></span>
+  <nav aria-label="Footer"><a href="/websites/">Websites</a><a href="/how-it-works/">How it works</a><a href="/check/">Check your site</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a></nav>
+</div></footer>
+<script type="module" src="/assets/site.js"></script>
+<script type="module" src="/assets/check.js"></script>
+</body>
+</html>
